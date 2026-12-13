@@ -1,0 +1,35 @@
+
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+#temperature {
+    font-size: 50px;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+#weatherStatus {
+    color: #666;
+    font-size: 18px;
+}
+
+.card h5 {
+    color: #2563eb;
+}
+
+.card p {
+    font-size: 16px;
+}
